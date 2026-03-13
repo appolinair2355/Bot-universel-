@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: baccarat-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        value: 7653246287:AAH7-HVGo9EqUo8DWfhnleZSN3Y8Gp5_Nfg
+      - key: PORT
+        value: 10000
+    plan: free
